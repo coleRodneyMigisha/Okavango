@@ -61,7 +61,7 @@ Many of us build with AI, so people will often review code they did not write. W
 | **Found by the usual checker** | **6 of 9** | **7 of 9** | **8 of 9** | **2 of 9** | **7 of 8** (6 of 8 if warnings are allowed) |
 | **Found with the extra linter** | **8 of 9** | None used | None used | **5 of 9** | **7 of 8** with Clippy pedantic |
 
-‡ In Rust the one-line way to read an answer, with serde, still checks it while running, so the mistake could not be written the same way. Do not compare Rust's score "of 8" directly with the others "of 9". The swap is missed because the test passes both values as plain text; giving each its own type, as the [example](stack-research/rust/README.md) does, stops it compiling.
+‡ In Rust the one-line way to read an answer, with serde, still checks it while running, so the mistake could not be written the same way. Do not compare Rust's score "of 8" directly with the others "of 9". Every language misses the swap because the test passes both values as plain text. Giving each its own type lets the checker catch it: a branded type in TypeScript, `NewType` in Python, a defined type in Go or a newtype in Rust, as the [example](stack-research/rust/README.md) does. We tried the first three in small separate tests (TypeScript 7, mypy 2.5 and `go vet`), not in PHP.
 
 This is a small test with mistakes we chose, so treat 7 and 8 as equal. No checker replaces tests or a careful reviewer.
 
@@ -104,7 +104,7 @@ Versions were current on 2026-12-22 and will date quickly. TypeScript 7 is the n
 
 *Opinion:* start with plain HTTP calls to providers instead of their SDKs. It keeps the core small and makes every adapter look alike.
 
-For signed webhooks to apps, [Standard Webhooks][standard-webhooks] is an open format with code for the first four languages. We did not check for Rust.
+For signed webhooks to apps, [Standard Webhooks][standard-webhooks] is an open format with code for the first four languages and [Rust][standard-webhooks-rust].
 
 ## Storing nothing while waiting for a result
 
@@ -189,6 +189,7 @@ Most systems save a request so they can retry it, and keep a table that says who
 [cloudrun-container]: https://docs.cloud.google.com/run/docs/container-contract
 [lambda-rust]: https://docs.aws.amazon.com/lambda/latest/dg/lambda-rust.html
 [workers-rust]: https://developers.cloudflare.com/workers/languages/rust/
+[standard-webhooks-rust]: https://github.com/standard-webhooks/standard-webhooks/tree/main/libraries/rust
 [smile-errors]: https://docs.usesmileid.com/developer-resources/sdks/server-side/error-handling
 [smile-webhooks]: https://docs.usesmileid.com/developer-resources/essentials/verification-webhooks/receive-webhooks
 [smile-payload]: https://docs.usesmileid.com/developer-resources/essentials/verification-webhooks/webhook-types/enhanced-kyc
