@@ -54,7 +54,7 @@ Signup requirements, who can get a test key without a company, and payment provi
 | Kora | Identity number | Yes, test data only | [API][kora], [sandbox][kora-sandbox] |
 | OmniCheck | Identity number, ID card or book, driving licence barcode | Not stated | [API][omnicheck], [ID checks][omnicheck-id] |
 | Prembly (IdentityPass) | Identity number, phone number | Yes, never charged. Signup needs a company email | [Coverage][prembly], [sandbox][prembly-sandbox] |
-| Smile ID | Identity number. Documents: identity card and green book, driving licence, passport, residence permit, refugee ID, seaman's book | Yes, cost not stated | [ID numbers][smile], [documents][smile-documents], [sandbox][smile-sandbox] |
+| Smile ID | Identity number, refugee ID number, phone number. Documents: identity card and green book, driving licence, passport, residence permit, refugee ID, seaman's book | Yes, cost not stated | [ID numbers][smile], [documents][smile-documents], [sandbox][smile-sandbox] |
 | Sumsub | Identity number | Yes, not billed. The free trial asks for company details | [Coverage][sumsub], [sandbox][sumsub-sandbox] |
 | VerifyNow | Identity number, refugee or asylum file number, smart ID card and driving licence barcodes, passport | Yes, uses no credits | [API][verifynow] |
 | Youverify | Identity number, phone number. Documents: ID card, driving licence, passport | Yes, never billed | [Coverage][youverify], [sandbox][youverify-sandbox] |

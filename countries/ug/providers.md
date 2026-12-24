@@ -21,7 +21,7 @@ A ‡ marks a claim we read only in a search engine's summary or in news coverag
 | Laboremus (Streamline), Kampala | **Registry:** national ID, through NIRA. The result is fetched later with a request ID. Also document, face, TIN and phone checks | Not found | **No sandbox to test in.** Streamline Flex, a web app, opens with an email and password, but it runs real paid checks on real people | Flex: pay per check. The API: through sales | [ID API][lab-niv], [KYC][lab-kyc], [Flex][lab-flex] |
 | NIRA (the register itself) | **Registry:** the source the others depend on. See [below](#nira-access-changed-in-2026) | A test environment, for institutions that connect | **No** | A signed agreement and onboarding | [Presentation, 2023][nira-pres] |
 | Prembly | National ID and phone number. The pages checked do not say whether this is a registry check | Yes. Checks return sample data until you are verified | **Yes, by the documented steps,** but sign-up needs a company email (see the [Kenya section](../ke/providers.md)) | Business registration number and certificate of incorporation, reviewed by hand | [KYC guide][prembly-kyc], [account][prembly-account] |
-| Smile ID | **Registry:** NIN (`NATIONAL_ID_NO_PHOTO`, 14 letters and digits). Basic KYC matches only the date of birth and card number. Enhanced KYC returns names and date of birth, no photo. **Document:** national ID, passport, driving licence, voter ID, travel documents and "resident ID", which it says **includes refugee IDs** | Yes. Any number in the right format works | **Not confirmed.** The docs do not say whether sandbox access comes before company checks | Company KYC | [Uganda ID][smile-ug], [Uganda documents][smile-country], [sandbox][smile-sandbox], [test IDs][smile-test] |
+| Smile ID | **Registry:** NIN (`NATIONAL_ID_NO_PHOTO`, 14 letters and digits). Basic KYC matches only the date of birth and card number. Enhanced KYC returns names and date of birth, no photo. **Phone number:** the older docs match it with the person's names. It is in the published ID list but not on the Uganda page. **Document:** national ID, passport, driving licence, voter ID, travel documents and "resident ID", which it says **includes refugee IDs** | Yes, separate from production, with its own keys. Accepts Smile ID's test identities only: the name and email decide the result, and the ID number only has to match the format | **Not confirmed: the docs conflict (checked 24 Dec 2026).** Company KYC is asked for only for production, and the current setup guide says to create an account in the portal. The older sign-up guide starts with a call to Smile ID, then one form for both the account and company KYC. Neither says whether a person without a company qualifies | Company KYC, then a funded wallet. The older docs list an incorporation document or, "if you are not yet incorporated", a record of tax-paying status and domicile, plus a director's ID | [Uganda ID][smile-ug], [full ID list][smile-list], [phone][smile-phone], [Uganda documents][smile-country], [sandbox][smile-sandbox], [test IDs][smile-test], [setup][smile-setup], [older sign-up][smile-signup], [older KYC list][smile-kyc] |
 | Trinsic | **Registry:** NIN, card number and date of birth, matched with the government record | Yes, with published test data | **Not confirmed** | Contact Trinsic to register before live use | [Uganda NID][trinsic] |
 | Youverify | **Document:** driving licence and ID card. Uganda has no country-specific registry endpoint. "Global ID Validation" covers other countries, but Uganda is not confirmed | Yes | **Yes, by the documented steps** (see the [Kenya section](../ke/providers.md)) | Business documents | [Coverage][youverify] |
 
@@ -80,7 +80,7 @@ Research only. No transactions were made. Mobile money here means MTN and Airtel
 - What does NIRA charge now, and can a company outside financial services join?
 - Does the Office of the Prime Minister offer any system for checking refugee IDs?
 - May refugees register SIM cards today, and with which document?
-- Will Smile ID, MTN and pawaPay give sandbox access to someone with no company? Ask them directly.
+- Will Smile ID, MTN and pawaPay give sandbox access to someone with no company? Smile ID's docs [conflict](#uganda-kyc--id-verification-providers). Ask them directly.
 - What does Airtel's portal require for sandbox and live access in Uganda?
 - Is Prembly's Ugandan national ID check a registry check?
 - Two leads were not verified: UNIFID, which has a page on checking Ugandan NINs, and Yo! Payments, whose API page we could not open.
@@ -111,6 +111,11 @@ Research only. No transactions were made. Mobile money here means MTN and Airtel
 [smile-sandbox]: https://docs.usesmileid.com/developer-resources/essentials/testing-in-sandbox
 [smile-test]: https://docs.usesmileid.com/developer-resources/essentials/testing-in-sandbox/test-id-number
 [smile-legacy]: https://legacy-docs.usesmileid.com/supported-id-types/for-individuals-kyc/backed-by-id-authority/supported-countries/uganda/national-id-without-photo
+[smile-list]: https://docs.usesmileid.com/api-reference/core-resources/services/supported-id-types
+[smile-phone]: https://legacy-docs.usesmileid.com/products/for-individuals-kyc/phone-number-verification
+[smile-setup]: https://docs.usesmileid.com/developer-resources/sdks/server-side/setup
+[smile-signup]: https://legacy-docs.usesmileid.com/getting-started/signing-up
+[smile-kyc]: https://legacy-docs.usesmileid.com/getting-started/complete-your-kyc
 [trinsic]: https://docs.trinsic.id/docs/uganda-nid-match-2
 [youverify]: https://doc.youverify.co/resources/coverage
 [airtel]: https://developers.airtel.africa/

@@ -34,7 +34,7 @@ order. A listing is not a recommendation.
 | Dojah | NIN, BVN, phone number (licence/voter's card/passport/TIN in dashboard guide, API coverage to confirm) | Yes — mock data, never charges wallet; solo-dev sandbox yes | [docs.dojah.io](https://docs.dojah.io/get-started/country-coverage) |
 | Mono (Lookup) | NIN, vNIN, BVN, driver's licence, passport, TIN, phone-number NIN lookup | Yes generally; registered Nigerian businesses only, solo-dev path not documented | [docs.mono.co](https://docs.mono.co/docs/lookup/overview) |
 | Prembly (IdentityPass) | BVN, NIN, passport, driver's licence, voter's card, phone number | Yes — fixed sample responses; solo-dev sandbox yes | [docs.prembly.com](https://docs.prembly.com/guides/products/verification/kyc) |
-| Smile ID | NIN, BVN, phone number, voter's ID and more (full list not enumerated officially) | Yes — isolated test environment; solo-dev access not confirmed in docs | [smile.id](https://smile.id/countries/nigeria) |
+| Smile ID | NIN, NIN slip, BVN, bank account, phone number, voter ID, driver's licence, passport. Virtual NIN: its own pages conflict. Tax ID not listed | Yes, test identities only. Access without a company not confirmed: the docs conflict | [ID numbers](https://docs.usesmileid.com/id-coverage/verify-with-id-number/nigeria), [details](providers.md) |
 | VerifyMe / QoreID | NIN, vNIN, BVN, driver's licence, voter's card, TIN, CAC | Yes — test environment; solo-dev testing yes | [docs.qoreid.com](https://docs.qoreid.com/docs/our-service-availability) |
 | Youverify | BVN, NIN, driver's licence, phone number, Tax ID, bank account | Yes — isolated sandbox, synthetic data; solo-dev sandbox yes | [doc.youverify.co](https://doc.youverify.co/resources/coverage) |
 
