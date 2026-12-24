@@ -76,23 +76,27 @@ chore: add lint workflow
 
 Anything stating a fact about a country (an ID format, a regulator rule, a provider's API) **must link a source**, ideally the official issuer, regulator or provider documentation. Unsourced claims won't be merged. If sources disagree, say so in the PR.
 
-## Adding a country to `docs/providers.md`
+## Country provider research
 
-Add the new country at the end of the file, using the headings below. Put the country's name in every heading, because the Markdown check fails if two headings in a file are the same.
+Update `countries/<code>/providers.md` for the affected country instead of adding provider tables to `docs/providers.md`. The [provider index](docs/providers.md) links to the country files; update it only when adding an approved country or when its baseline status changes.
+
+When opening a PR, update the relevant country README summary if it changes, and request review from the affected country lead. Keep country-specific PRs focused on one country where practical. Shared provider research may touch multiple country files; request review from every affected country lead. The existing country CODEOWNERS rules apply to these paths.
+
+For an approved new country, create its `countries/<code>/providers.md` using:
 
 ```markdown
-## <Country> (`<code>`)
+# <Country> (`<code>`)
 
-### <Country> KYC / ID verification providers
+## <Country> KYC / ID verification providers
 
-### <Country> Payment / payout providers
+## <Country> Payment / payout providers
 
-### <Country> Notes
+## <Country> Notes
 
-### <Country> Open questions
+## <Country> Open questions
 ```
 
-Replace `<Country>` with the country's name and `<code>` with its two-letter code, the same one used for its folder in `countries/`.
+Use the same two-letter code as the country folder. Include official sources, supported IDs or rails, sandbox and signup requirements, solo-developer eligibility and unresolved gaps. Do not repeat factual tables in the index.
 
 ## Data and secrets: hard rules
 

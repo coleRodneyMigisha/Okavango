@@ -14,7 +14,7 @@ Every fact on this page needs a source link. Unsourced lines get the `needs-sour
 ## 2. Verification providers
 
 Summary only — signup requirements and solo-developer sandbox access are
-in [docs/providers.md](../../docs/providers.md). In alphabetical order. A
+in [Kenya provider research](providers.md). In alphabetical order. A
 listing is not a recommendation.
 
 | Provider | ID types covered | Sandbox? | Docs |
@@ -27,7 +27,7 @@ listing is not a recommendation.
 
 Payment/payout providers for Kenya (DPO Pay, Flutterwave, IntaSend, Kopo
 Kopo, M-Pesa Daraja, Paystack, Pesapal) are researched in
-[docs/providers.md](../../docs/providers.md); the section 3 rails table
+[Kenya provider research](providers.md); the section 3 rails table
 is still to be filled in a separate PR.
 
 ## 3. Payment rails
