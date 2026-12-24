@@ -6,8 +6,20 @@ Closes #
 
 ## Country / area
 
-- [ ] 🇳🇬 ng  - [ ] 🇰🇪 ke  - [ ] 🇿🇦 za  - [ ] 🇧🇼 bw  - [ ] 🇺🇬 ug  - [ ] 🇬🇭 gh  - [ ] Not country-specific
-- [ ] KYC  - [ ] Payments  - [ ] Compliance docs  - [ ] Tooling
+- [ ] 🇳🇬 ng
+- [ ] 🇰🇪 ke
+- [ ] 🇿🇦 za
+- [ ] 🇧🇼 bw
+- [ ] 🇺🇬 ug
+- [ ] 🇬🇭 gh
+- [ ] Not country-specific
+
+## Sections covered
+
+- [ ] KYC
+- [ ] Payments
+- [ ] Compliance docs
+- [ ] Tooling
 
 ## How was it tested?
 
