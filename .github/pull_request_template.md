@@ -38,3 +38,6 @@ Closes #
 - [ ] **No API keys, tokens or passwords**
 - [ ] Facts about a country link to official sources
 - [ ] I updated docs where needed
+
+<!-- Provider research PRs only: use the dedicated provider_research.md template.
+     See CONTRIBUTING.md for selection instructions. Other PRs can ignore this note. -->
