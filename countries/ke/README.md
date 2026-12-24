@@ -22,7 +22,7 @@ listing is not a recommendation.
 | Dojah | National ID, passport, KRA PIN | Yes — mock data, never charges wallet; sandbox before compliance | [docs.dojah.io](https://docs.dojah.io/get-started/country-coverage) |
 | Prembly (IdentityPass) | National ID, alien ID, passport, driver's licence, KRA PIN, phone number | Yes — sample data until verified; company email required to sign up | [docs.prembly.com](https://docs.prembly.com/guides/products/verification/kyc) |
 | QoreID / VerifyMe | National ID, passport, alien card | Yes — test environment, unlimited test wallet; test without organisation details | [docs.qoreid.com](https://docs.qoreid.com/docs/kenya-id) |
-| Smile ID | National ID, alien ID, passport, driver's licence, KRA PIN, resident ID and more (IPRS/eCitizen/BRS authorities; full list partly unnamed) | Yes per SDK docs — test identities; solo-dev access not confirmed | [smile.id](https://smile.id/countries/kenya) |
+| Smile ID | National ID, alien card (also refugee ID numbers), passport, KRA PIN, driver's licence, phone number, and document checks | Yes, test identities only. Access without a company not confirmed: the docs conflict | [ID numbers](https://docs.usesmileid.com/id-coverage/verify-with-id-number/kenya), [details](providers.md) |
 | Youverify | National ID, alien ID, passport, driver's licence, KRA PIN, phone number, bank account and more | Yes — isolated sandbox, synthetic data; free workspace signup | [doc.youverify.co](https://doc.youverify.co/resources/coverage) |
 
 Payment/payout providers for Kenya (DPO Pay, Flutterwave, IntaSend, Kopo

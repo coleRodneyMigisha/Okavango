@@ -44,7 +44,7 @@ The full comparison, with sandbox access, sign-up needs and payment providers, i
 
 | Kind of check | What it shows | Providers that document it for Uganda |
 |---|---|---|
-| Registry: details compared with an authority's records | The record exists and matches | Dojah (NIN, voter, telco), Laboremus (NIN), NIRA itself, Smile ID (NIN), Trinsic (NIN) |
+| Registry: details compared with an authority's records | The record exists and matches | Dojah (NIN, voter, telco), Laboremus (NIN), NIRA itself, Smile ID (NIN, phone number), Trinsic (NIN) |
 | Document: a photo of the ID is read and tested | The document looks genuine. Not that a record exists | Didit (includes the refugee card), Laboremus, Smile ID (says it includes refugee IDs), Youverify |
 | Format: length and characters | Nothing about the person | None needed. See [ID types](#1-id-types) |
 
