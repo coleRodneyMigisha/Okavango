@@ -21,7 +21,7 @@ okavango is an open-source toolkit that puts one clean interface in front of the
 | 🇺🇬 Uganda | `ug` | ID formats, verification providers, mobile money | [`countries/ug`](countries/ug) |
 | 🇬🇭 Ghana | `gh` | ID formats, verification providers, payment rails | [`countries/gh`](countries/gh) |
 
-Want your country added? [Open a "New country" issue](../../issues/new/choose).
+Want your country added? [Open a "New country" issue](../../issues/new/choose) or start a [Discussion](../../discussions). Check for an existing request first. Maintainers coordinate the request and follow the [new-country decision process](MAINTAINERS.md#new-country-requests) before adding it to the roadmap.
 
 ## What we're building
 
@@ -54,7 +54,7 @@ You don't need an invite to contribute. Fork the repo, pick an issue, open a pul
 
 - 👋 New here? Start with issues labelled [`good first issue`](../../issues?q=is%3Aopen+label%3A%22good+first+issue%22).
 - 📖 Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first PR.
-- 💬 Ideas and questions go to [Discussions](../../discussions), not issues.
+- 💬 General ideas and questions go to [Discussions](../../discussions). New-country requests can start there or through the issue form.
 - 🔒 Found a security problem? **Don't open an issue.** Follow [SECURITY.md](SECURITY.md).
 
 Non-coders are welcome too: researching a country's ID rules, checking official sources, writing docs and testing are all real contributions.
