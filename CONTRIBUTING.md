@@ -109,9 +109,10 @@ If you accidentally commit something sensitive, tell a maintainer **privately** 
 ## Issues
 
 - **Bug?** Use the Bug report form.
-- **New country or ID type?** Use the New country / ID type form.
+- **New country?** Use the [New country / ID type form](../../issues/new/choose) or start a [Discussion](../../discussions). Check for an existing request first. Maintainers link both locations and follow the [new-country decision process](MAINTAINERS.md#new-country-requests) before approving roadmap expansion.
+- **New ID type or payment rail for an existing country?** Use the New country / ID type form.
 - **Provider integration?** Use the Provider request form.
-- **Idea or question?** Use [Discussions](../../discussions) instead.
+- **General idea or question?** Use [Discussions](../../discussions) instead.
 
 ## Labels you'll see
 
