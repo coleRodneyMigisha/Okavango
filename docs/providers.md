@@ -26,7 +26,7 @@ Detailed research now lives in each country's `providers.md`, so changes are rou
 
 ## Uganda (`ug`)
 
-[Uganda provider research](../countries/ug/providers.md) — Existing country-page research; consolidation pending — [#76](https://github.com/okavang0/Okavango/issues/76).
+[Uganda provider research](../countries/ug/providers.md) — KYC and payment provider research; open questions listed — [#76](https://github.com/okavang0/Okavango/issues/76).
 
 ## Ghana (`gh`)
 
