@@ -64,6 +64,18 @@ chore: add lint workflow
 - Link the issue: `Closes #12`.
 - Make sure checks pass.
 
+### Provider research PRs only
+
+For new or revised KYC/payment provider research, use the [provider research PR template](.github/PULL_REQUEST_TEMPLATE/provider_research.md). Ordinary code, documentation, compliance and tooling PRs use the default template unless they also change provider research.
+
+On the GitHub compare page, append `?quick_pull=1&template=provider_research.md` to the compare URL (or `&template=provider_research.md` if it already has query parameters). For example, for a fork, replace `YOUR-USERNAME` and `YOUR-BRANCH` in:
+
+```text
+https://github.com/okavang0/Okavango/compare/main...YOUR-USERNAME:YOUR-BRANCH?quick_pull=1&template=provider_research.md
+```
+
+If a PR is already open or the default template appears, copy the provider research checklist from the dedicated template into its description. Request review from each affected country lead; explain non-applicable or unresolved items. The checklist is not required for unrelated PRs.
+
 ## Review and merge rules
 
 - `main` is protected: nothing lands without a PR and **1 approving review**.
