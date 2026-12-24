@@ -26,7 +26,7 @@ Notes:
 ## 2. Verification providers
 
 Summary only — signup requirements and solo-developer sandbox access are in
-[docs/providers.md](../../docs/providers.md#nigeria-ng). In alphabetical
+[Nigeria provider research](providers.md). In alphabetical
 order. A listing is not a recommendation.
 
 | Provider | ID types covered | Sandbox? | Docs |
@@ -42,7 +42,7 @@ order. A listing is not a recommendation.
 
 Payment/payout providers for Nigeria (Paystack, Flutterwave, Monnify, Squad,
 OPay, PalmPay, Bachs) are researched in
-[docs/providers.md](../../docs/providers.md#nigeria-ng); the rails table
+[Nigeria provider research](providers.md); the rails table
 below is still to be filled in a separate PR.
 
 | Rail (bank transfer, mobile money, card…) | Operator | Cross-border? | Docs |

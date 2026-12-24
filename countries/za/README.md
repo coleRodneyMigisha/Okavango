@@ -42,7 +42,7 @@ The links to regulation 3 and Annexure 8 go to a private reprint of the Identifi
 
 ## 2. Verification providers
 
-Signup requirements, who can get a test key without a company, and payment providers are in [docs/providers.md](../../docs/providers.md#south-africa-za). In alphabetical order. A listing is not a recommendation.
+Signup requirements, who can get a test key without a company, and payment providers are in [South Africa provider research](providers.md). In alphabetical order. A listing is not a recommendation.
 
 | Provider | ID types covered | Sandbox? | Docs |
 |---|---|---|---|

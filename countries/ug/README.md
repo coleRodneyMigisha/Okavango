@@ -40,6 +40,8 @@ Six people described their own documents on 22 December 2026 through an anonymou
 
 ## 2. Verification providers
 
+See [Uganda provider research](providers.md) for the detailed research workstream and its status.
+
 In alphabetical order. A listing is not a recommendation.
 
 | Provider | ID types covered | Sandbox? | Docs |
