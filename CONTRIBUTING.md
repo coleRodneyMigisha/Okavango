@@ -84,6 +84,18 @@ If a PR is already open or the default template appears, copy the provider resea
 - Reviewers aim to respond within **3 days**. Ping in the PR if it has been longer.
 - Be kind in reviews. Critique the code, not the person.
 
+## Changelog updates
+
+The [project changelog](CHANGELOG.md) lists merged work. The **Prepare changelog update** workflow runs after changes to `main` (excluding changelog-only pushes), daily at 08:00 WAT, or manually from [Actions](https://github.com/okavang0/Okavango/actions). It reads merged PRs targeting `main`, preserves existing entries, and records new PR titles, dates, links and authors. Changelog-only PRs are intentionally omitted to avoid feedback loops; issue creation, direct commits and proposals are not automatically recorded.
+
+The workflow respects the organization restriction on Actions creating or approving PRs:
+
+1. After a run with new entries, use the [automation branch compare link](https://github.com/okavang0/Okavango/compare/main...automation/changelog?expand=1) from the job summary to open a normal PR, or review the existing PR for that branch.
+2. If branch publishing is unavailable, download the `changelog` artifact from the completed run, replace `CHANGELOG.md` on a fresh branch based on `main`, review the diff and open a PR manually.
+3. Review the generated titles and context, ensure CI passes and merge through the usual process. Do not give the bot bypass or PR-approval permissions.
+
+The `automation/changelog` branch is reserved for generated changes: do not edit it by hand. New runs may replace its bot-only commits with a fresh snapshot of `main`; the workflow refuses to replace non-bot or non-changelog commits and uses a push lease to protect concurrent edits. Download the artifact instead if a branch contains manual work. No step pushes to `main` or creates, approves or merges a PR.
+
 ## Country contributions: the evidence rule
 
 Anything stating a fact about a country (an ID format, a regulator rule, a provider's API) **must link a source**, ideally the official issuer, regulator or provider documentation. Unsourced claims won't be merged. If sources disagree, say so in the PR.
