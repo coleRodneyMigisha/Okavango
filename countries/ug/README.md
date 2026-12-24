@@ -40,17 +40,19 @@ Six people described their own documents on 22 December 2026 through an anonymou
 
 ## 2. Verification providers
 
-See [Uganda provider research](providers.md) for the detailed research workstream and its status.
+The full comparison, with sandbox access, sign-up needs and payment providers, is in [Uganda provider research](providers.md). In alphabetical order. A listing is not a recommendation.
 
-In alphabetical order. A listing is not a recommendation.
+| Kind of check | What it shows | Providers that document it for Uganda |
+|---|---|---|
+| Registry: details compared with an authority's records | The record exists and matches | Dojah (NIN, voter, telco), Laboremus (NIN), NIRA itself, Smile ID (NIN), Trinsic (NIN) |
+| Document: a photo of the ID is read and tested | The document looks genuine. Not that a record exists | Didit (includes the refugee card), Laboremus, Smile ID (says it includes refugee IDs), Youverify |
+| Format: length and characters | Nothing about the person | None needed. See [ID types](#1-id-types) |
 
-| Provider | ID types covered | Sandbox? | Docs |
-|---|---|---|---|
-| Dojah | NIN (needs the mother's maiden name), voter lookup, telco subscriber | Yes | [NIN][dojah-nin], [voter][dojah-voter], [telco][dojah-telco], [sandbox][dojah-sandbox] |
-| NIRA (the national register itself) | National ID information | Test environment for institutions that connect | [NIRA presentation][nira-pres] |
-| Smile ID | NIN (`NATIONAL_ID_NO_PHOTO`); returns no photo | Yes | [Uganda][smile-ug], [test IDs][smile-test] |
+Prembly also lists a Ugandan national ID check, but not which kind.
 
-**Connecting to NIRA directly** ([NIRA presentation][nira-pres], 2023): write to the Executive Director, hold technical talks, sign a memorandum of understanding that sets access levels, then move from the test environment to production over a VPN. NIRA bills each record accessed, except to government. It offers a yes or no check and, with the person's consent, a check that returns their details.
+**NIRA access changed in 2026** ‡. News reports say a new Partner Management System is live and that a NIN may now need the customer's fingerprint or iris with it. This could affect every provider that checks a NIN by text alone. [Details and sources](providers.md#nira-access-changed-in-2026).
+
+**Refugee IDs.** We found document checks, but no registry check. [Details](providers.md#refugee-ids).
 
 **Fees.** NIRA's [summary of the 2024 fee amendment][nira-fees] lists, for bulk access or bulk use of the register, a range "starting with 45 Shs to Ug. Shs. 100 for verification" and UGX 500 "for each record in respect of an individual". Confirm the current price with NIRA.
 
@@ -125,8 +127,8 @@ Notify the Office immediately, using Form 7 (section 23, regulation 33). The Off
 - Did the card number change on cards issued from 2025? Do older and newer passports differ in length?
 - What are the formats of passport, driving licence, refugee ID and voter numbers?
 - Who issues driving licences day to day, and is there an official page for the licence number?
-- How can a developer verify refugee IDs, and which providers do it?
-- What are the current NIRA prices and onboarding terms for a private company?
+- Can a refugee ID be checked against the issuer's records? We found [document checks only](providers.md#refugee-ids).
+- What are the current NIRA prices and onboarding terms for a private company, and is a fingerprint or iris now [required](providers.md#nira-access-changed-in-2026)?
 - Does sending data abroad need adequacy and consent, or either one? Regulation 30 and the registration undertaking differ.
 - Section numbers here follow the Acts as passed. Do the 2023 revised editions renumber them?
 - Has the Data Protection and Privacy Act been amended since 2019? The Anti-Money Laundering Act was also amended [in 2022][aml-2022], in sections this page does not use.
@@ -135,7 +137,6 @@ Notify the Office immediately, using Form 7 (section 23, regulation 33). The Off
 - What are the mobile money transaction limits?
 
 [smile-ug]: https://docs.usesmileid.com/id-coverage/verify-with-id-number/uganda
-[smile-test]: https://docs.usesmileid.com/developer-resources/essentials/testing-in-sandbox/test-id-number
 [trinsic]: https://docs.trinsic.id/docs/uganda-nid-match-2
 [nin-lib]: https://docs.rs/uganda-national-identification-number/latest/uganda_national_identification_number/
 [id4d]: https://documents1.worldbank.org/curated/en/921761542144309171/pdf/132011-REVISED-PUBLIC-ID4D-Uganda-Diagnostic-12282018.pdf
@@ -148,9 +149,6 @@ Notify the Office immediately, using Form 7 (section 23, regulation 33). The Off
 [tin]: https://ura.go.ug/en/domestic-taxes/tin-application/tin-registration-individual/
 [dojah-nin]: https://docs.dojah.io/api-reference/individual-verification/uganda/nin
 [dojah-voter]: https://docs.dojah.io/api-reference/individual-verification/uganda/voter-id
-[dojah-telco]: https://docs.dojah.io/api-reference/individual-verification/uganda/telco-subscriber
-[dojah-sandbox]: https://docs.dojah.io/api-reference/get-started/sandbox-test-data
-[nira-pres]: https://id4africa.com/wp-content/uploads/2023/06/PS1-S3-5-Rosemary-Kisembo-NIRA-Uganda.pdf
 [nira-fees]: https://www.nira.go.ug/media/2024/10/SUMMARY-OF-THE-REGISTRATION-OF-PERSONS-FEES.pdf
 [bou-frame]: https://bou.or.ug/uploads/Revised_BOU_National_Payment_Systems_Oversight_Framework_2025_698b3e9745.pdf
 [uncdf]: https://migrantmoney.uncdf.org/wp-content/uploads/2025/05/Uganda-Infrastructure-Assessment-Report_April2025.pdf
