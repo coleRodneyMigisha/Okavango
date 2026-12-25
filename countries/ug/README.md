@@ -22,6 +22,14 @@ Sources were checked on 2026-12-22. A ‡ marks a claim we read only in a search
 
 **Do not validate the NIN beyond its length and characters.** A [community library][nin-lib] ‡ describes two letters (`CM` or `CF` for citizens), eight digits, then four letters or digits. Two of the five NINs reported below have a letter where it expects the eighth digit. No official source sets a layout, and the regulations leave the form to NIRA.
 
+**A softer check for citizens: `^C[MF][0-9A-Z]{12}$`.** This pattern, from the test-data site [Global IDs][globalids], means `CM` or `CF`, then twelve letters or digits, after removing spaces and changing to capitals. It fits all five NIN shapes below, and all six contributors reported one of those two prefixes. Use it to **warn, not to reject**:
+
+- It is not official. The site rates its own data "best-effort", and we found no mention of Uganda in the Wikipedia article it cites (checked 2026-12-25).
+- The site says other first letters cover residents and refugees, so rejecting them would lock those people out.
+- It refuses the all-zero test NIN that Smile ID and Trinsic publish.
+
+Do not use the site's generated NINs as test data: it says they are "not collision-guaranteed", so one could belong to a real person.
+
 ### Shapes reported by contributors
 
 Six people described their own documents on 22 December 2026 through an anonymous form that accepts only `L` (letter) and `9` (digit), so no real number was collected. **This is self-reported and not official.** Six answers cannot establish a format, and nobody checked them against the documents. Five national ID cards were issued before 2025 and one in 2025 or later.
@@ -138,6 +146,7 @@ Notify the Office immediately, using Form 7 (section 23, regulation 33). The Off
 
 [smile-ug]: https://docs.usesmileid.com/id-coverage/verify-with-id-number/uganda
 [trinsic]: https://docs.trinsic.id/docs/uganda-nid-match-2
+[globalids]: https://globalids.dev/ug/nin/
 [nin-lib]: https://docs.rs/uganda-national-identification-number/latest/uganda_national_identification_number/
 [id4d]: https://documents1.worldbank.org/curated/en/921761542144309171/pdf/132011-REVISED-PUBLIC-ID4D-Uganda-Diagnostic-12282018.pdf
 [ucic]: https://www.ngobureau.go.ug/sites/default/files/laws_regulations/2020/12/The%20Uganda%20Citizenship%20and%20Immigration%20Act.pdf
