@@ -25,10 +25,12 @@ Sources were checked on 2026-12-22. A ‡ marks a claim we read only in a search
 **A softer check for citizens: `^C[MF][0-9A-Z]{12}$`.** This pattern, from the test-data site [Global IDs][globalids], means `CM` or `CF`, then twelve letters or digits, after removing spaces and changing to capitals. It fits all five NIN shapes below, and all six contributors reported one of those two prefixes. Use it to **warn, not to reject**:
 
 - It is not official. The site rates its own data "best-effort", and we found no mention of Uganda in the Wikipedia article it cites (checked 2026-12-25).
-- The site says other first letters cover residents and refugees, so rejecting them would lock those people out.
+- Other first letters exist. The [World Bank][id4d] (2018) says `C` is for citizens and `A` for aliens, meaning legal foreign residents. A specimen card on the [Uganda Mission in Geneva's page][geneva-id] starts with `DM`. Rejecting these would lock people out.
 - It refuses the all-zero test NIN that Smile ID and Trinsic publish.
 
-Do not use the site's generated NINs as test data: it says they are "not collision-guaranteed", so one could belong to a real person.
+**What the specimen cards show.** The Geneva page has pictures of sample cards, but no written format rule. One has a 14-character NIN, shape `LL99999999999L`, and what looks like a 9-digit card number. The other shows plain counting digits, 13 for the NIN and 10 for the card number, which look like placeholders. Treat both as illustrations, not rules (checked 2026-12-25).
+
+Do not use Global IDs' generated NINs as test data: the site says they are "not collision-guaranteed", so one could belong to a real person.
 
 ### Shapes reported by contributors
 
@@ -146,6 +148,7 @@ Notify the Office immediately, using Form 7 (section 23, regulation 33). The Off
 
 [smile-ug]: https://docs.usesmileid.com/id-coverage/verify-with-id-number/uganda
 [trinsic]: https://docs.trinsic.id/docs/uganda-nid-match-2
+[geneva-id]: https://geneva.mofa.go.ug/consular/national-id
 [globalids]: https://globalids.dev/ug/nin/
 [nin-lib]: https://docs.rs/uganda-national-identification-number/latest/uganda_national_identification_number/
 [id4d]: https://documents1.worldbank.org/curated/en/921761542144309171/pdf/132011-REVISED-PUBLIC-ID4D-Uganda-Diagnostic-12282018.pdf
